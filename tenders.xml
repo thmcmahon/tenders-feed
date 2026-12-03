@@ -4,22 +4,8 @@
     <title>AusTender Current ATM List</title>
     <language>en-AU</language>
     <link>https://www.tenders.gov.au/Atm/List</link>
-    <lastBuildDate>Tue, 01 Dec 2026 16:35:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:35:07 GMT</lastBuildDate>
     <description>AusTender Current ATM List</description>
-    <item>
-      <title>TN107466: AGO Prime Systems Integrator</title>
-      <link>https://www.tenders.gov.au/Atm/Show/9246b8f0-7062-427d-8cdb-bacf05c23a89</link>
-      <description>&lt;p&gt;AGO Prime Systems Integrator&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/9246b8f0-7062-427d-8cdb-bacf05c23a89</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Navy/TF/CCTS/RFI: Collins Class Training Services RFI</title>
-      <link>https://www.tenders.gov.au/Atm/Show/9e8030b2-7e43-4df4-8f68-c3d17cb9fd25</link>
-      <description>&lt;p&gt;Collins Class Training Services&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/9e8030b2-7e43-4df4-8f68-c3d17cb9fd25</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
     <item>
       <title>6300-2026-27: ISO 9001 Certification Services - Energy and Resources</title>
       <link>https://www.tenders.gov.au/Atm/Show/bf863ce2-5d5e-428b-855d-9535ad4145c1</link>
@@ -635,6 +621,13 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Antarctic ATM26/3310: ATM 26/3310 BMCS Backplanes</title>
+      <link>https://www.tenders.gov.au/Atm/Show/a0e0acdd-43d0-46f1-970a-4e23c474d87a</link>
+      <description>&lt;p&gt;Provision of Building Control Management System (BMCS) Backplanes to the Australian Antarctic Division&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/a0e0acdd-43d0-46f1-970a-4e23c474d87a</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>26CPU208: 2028 Comcare National Conference venue hire and catering</title>
       <link>https://www.tenders.gov.au/Atm/Show/4221de83-b3bf-4c00-bd8a-9aeb9324ec71</link>
       <description>&lt;p&gt;Venue services for Comcare’s biennial national conference, including conference facilities, catering, and support services in a major Australian city.&lt;/p&gt;</description>
@@ -679,6 +672,13 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>10033947/2: Norfolk Island Health &amp; Residential Aged Care Service Advisory Committee</title>
+      <link>https://www.tenders.gov.au/Atm/Show/28b69621-0288-46c5-a7d6-a7b7f40690fa</link>
+      <description>&lt;p&gt;Procure the services of a one person to serve as a community representative on an advisory committee.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/28b69621-0288-46c5-a7d6-a7b7f40690fa</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ATM_2026_7576: Australian Guidelines for Water Recycling - Update</title>
       <link>https://www.tenders.gov.au/Atm/Show/a2b7e874-6515-4c9f-94a9-329ff4f85c33</link>
       <description>&lt;p&gt;DCCEEW is seeking a service provider to develop a roadmap outlining a staged approach for updating the suite of AGWR guidance documents and deliver priority work within available funding.&lt;/p&gt;</description>
@@ -686,11 +686,25 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>10033947/1: Norfolk Island Health &amp; Residential Aged Care Service Advisory Committee</title>
+      <link>https://www.tenders.gov.au/Atm/Show/dd0b1639-ecc8-4fa5-ac48-74f0ca3ca304</link>
+      <description>&lt;p&gt;Procure the services of 5 people with clinical and/or corporate experience and expertise to serve as members of an advisory committee.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/dd0b1639-ecc8-4fa5-ac48-74f0ca3ca304</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>ATM_2026_3308: Approach to Market in Relation to a Transmission Electron Microscope</title>
       <link>https://www.tenders.gov.au/Atm/Show/b1046b3e-0903-4e43-a0fa-5b2b56f723f8</link>
       <description>&lt;p&gt;Transmission Electron Microscope&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/b1046b3e-0903-4e43-a0fa-5b2b56f723f8</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>FIN-2026-27-00285: Property upgrades in geographically dispersed office accommodation</title>
+      <link>https://www.tenders.gov.au/Atm/Show/ef811313-fa8a-4ed6-9348-85caa7bec14d</link>
+      <description>&lt;p&gt;property upgrades&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/ef811313-fa8a-4ed6-9348-85caa7bec14d</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>26AMSA137: Port Walcott Buoy Mooring and Equipment Changes</title>
@@ -862,6 +876,22 @@
       <description>&lt;p&gt;&lt;span&gt;The AAHRP engages researchers to produce original historical research that enhances understanding of the Australian Army's past and future capability.&lt;/span&gt;&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/073d59c1-636d-4fe5-8ba0-e68e70d6a32b</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>1001040140: LONG TERM COMMONWEALTH LEASE HUNTER REGION, NSW</title>
+      <link>https://www.tenders.gov.au/Atm/Show/5fc1443c-769d-4cff-a4fd-a0bd1871cc99</link>
+      <description>&lt;p&gt;Commonwealth Lease – Services Australia.&lt;/p&gt;
+&lt;p&gt;Exceptional Leasing Opportunity: Hunter Region, NSW&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/5fc1443c-769d-4cff-a4fd-a0bd1871cc99</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PROC-9177510: ACRCP6-Integrated Rust Initiative : National Coordinator</title>
+      <link>https://www.tenders.gov.au/Advert/Show/3aa5ee48-77d6-42c4-b480-73aa189cb979</link>
+      <description>&lt;p&gt;ACRCP6-Integrated Rust Initiative : National Coordinator&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Advert/Show/3aa5ee48-77d6-42c4-b480-73aa189cb979</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>ATM_2026_7356: 2026 Strategic purchase of water rights to bridge the gap in the NSW Lachlan</title>
