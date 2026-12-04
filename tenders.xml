@@ -4,22 +4,8 @@
     <title>AusTender Current ATM List</title>
     <language>en-AU</language>
     <link>https://www.tenders.gov.au/Atm/List</link>
-    <lastBuildDate>Wed, 02 Dec 2026 16:35:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:35:05 GMT</lastBuildDate>
     <description>AusTender Current ATM List</description>
-    <item>
-      <title>6300-2026-27: ISO 9001 Certification Services - Energy and Resources</title>
-      <link>https://www.tenders.gov.au/Atm/Show/bf863ce2-5d5e-428b-855d-9535ad4145c1</link>
-      <description>&lt;p&gt;The provision of a service provider to deliver the ISO 9001 Certification Services - Energy and Resources&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/bf863ce2-5d5e-428b-855d-9535ad4145c1</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>PSC002821: Nuclear Medicine Manufacturing Facility - Safety Analysis Report</title>
-      <link>https://www.tenders.gov.au/Atm/Show/64fdf579-7a51-4684-a5b6-db6155892644</link>
-      <description>&lt;p&gt;Provision of Safety Analysis Report (SAR) consulting services to support regulatory licence applications for ANSTO's Nuclear Medicine Manufacturing Facility (NMMF) project, including preparation of the SAR, development of Plans and Arrangements, compilation of licence application documentation, and support for regulatory approvals.&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/64fdf579-7a51-4684-a5b6-db6155892644</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
     <item>
       <title>S-EST11113: RAAF Williamtown Refurbishment Works, NSW</title>
       <link>https://www.tenders.gov.au/Atm/Show/43ab2360-0596-4762-8931-8c540eb1c3e8</link>
@@ -232,13 +218,6 @@
       <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Antarctic ATM26/863: ATM 26/863 Supplementary Shipping Services</title>
-      <link>https://www.tenders.gov.au/Atm/Show/156231e2-c231-4eb8-9f82-789dc7ffe331</link>
-      <description>&lt;p&gt;Multi Year Supplementary Shipping and Port Side Services to Support the Australian Antarctic Program&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/156231e2-c231-4eb8-9f82-789dc7ffe331</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>RFT ANAO 051126: Financial Statements Audit Services - AMSA and ARPC</title>
       <link>https://www.tenders.gov.au/Atm/Show/fb78fafa-bb7e-4838-90bd-c94653dac643</link>
       <description>&lt;p&gt;Procurement of financial statements audit services for the Australian Maritime Safety Authority (AMSA) and Australian Reinsurance Pool Corporation (ARPC)&lt;/p&gt;</description>
@@ -260,9 +239,9 @@
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>RFI 09-2026: Learning Managemenet System (LMS)</title>
+      <title>RFI 09-2026: Learning Management System (LMS)</title>
       <link>https://www.tenders.gov.au/Atm/Show/2c35fc64-2e17-44ce-8949-a3ac3f49cde3</link>
-      <description>&lt;p&gt;Addendum 001 - Learning Management System&amp;nbsp;&lt;br&gt;Clarifications only&amp;nbsp;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Addendum 002 - Learning Management System&amp;nbsp;&lt;br&gt;Clarifications; and Word Version - AFP Business Requirements Catalogue LMS RFI&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/2c35fc64-2e17-44ce-8949-a3ac3f49cde3</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
     </item>
@@ -451,6 +430,13 @@
       <description>&lt;p&gt;Request for Information Market Sounding Strategic Sea Lift - Learmonth&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/de5296a2-9993-4bcf-8111-1fde4d89ceb6</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Antarctic ATM26/863: ATM 26/863 Supplementary Shipping Services</title>
+      <link>https://www.tenders.gov.au/Atm/Show/156231e2-c231-4eb8-9f82-789dc7ffe331</link>
+      <description>&lt;p&gt;Multi Year Supplementary Shipping and Port Side Services to Support the Australian Antarctic Program&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/156231e2-c231-4eb8-9f82-789dc7ffe331</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>CSIRORFT2026031: APLR Stage 2 Managing Contractor</title>
