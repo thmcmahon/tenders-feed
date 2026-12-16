@@ -4,29 +4,8 @@
     <title>AusTender Current ATM List</title>
     <language>en-AU</language>
     <link>https://www.tenders.gov.au/Atm/List</link>
-    <lastBuildDate>Mon, 14 Dec 2026 16:35:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:35:12 GMT</lastBuildDate>
     <description>AusTender Current ATM List</description>
-    <item>
-      <title>PIN_2026_0371: Transactional Banking Services</title>
-      <link>https://www.tenders.gov.au/Atm/Show/fe57b7b8-3983-4f19-be9c-091c2d91908d</link>
-      <description>&lt;p&gt;PIN_2026_0371 - Transactional Banking Services&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/fe57b7b8-3983-4f19-be9c-091c2d91908d</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>26AMSA007: North West Vernon Island Structure Refurbishment</title>
-      <link>https://www.tenders.gov.au/Atm/Show/9597f7fc-4052-4ae9-bf11-4014faa064f8</link>
-      <description>&lt;p&gt;North West Vernon Island Structure Refurbishment&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/9597f7fc-4052-4ae9-bf11-4014faa064f8</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ATM_2026_3731: Early Intervention Treatment and Triage Program</title>
-      <link>https://www.tenders.gov.au/Atm/Show/2b05f737-b4c8-487a-8d4a-19527a25b471</link>
-      <description>&lt;p&gt;The Department of Industry, Science and Resources is seeking a suitably qualified supplier to provide an integrated, nationally accessible early intervention triage and short-term treatment service for eligible employees experiencing new or emerging physical or psychological injury, illness or symptoms that are affecting, or may affect, their ability to work.&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/2b05f737-b4c8-487a-8d4a-19527a25b471</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
     <item>
       <title>DFAT-1064: Labour Mobility and Skills Support Program in Timor Leste</title>
       <link>https://www.tenders.gov.au/Atm/Show/5108d11c-5c9b-4237-866c-964db9aab148</link>
@@ -149,18 +128,18 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>PROC-17649: External Collection Agency (ECA) Mercantile Debt Management Services</title>
-      <link>https://www.tenders.gov.au/Atm/Show/a94e7587-7471-40f8-9351-1a37c93a64d1</link>
-      <description>&lt;p&gt;The Australian Taxation Office (ATO) is seeking to supplement its existing in-house debt management activities through engaging one or more External Collection Agencies (ECAs) to deliver Mercantile Debt Management Services.&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/a94e7587-7471-40f8-9351-1a37c93a64d1</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>FIN 2026-27-00168: Travel and Procurement Payment Services for the Australian Government</title>
       <link>https://www.tenders.gov.au/Atm/Show/fb76ba55-3624-49db-811a-f2d6f66ea2ae</link>
       <description>&lt;p&gt;Provision of Travel and Procurement Payment Services for the Australian Government.&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/fb76ba55-3624-49db-811a-f2d6f66ea2ae</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ATM_2026_3731: Early Intervention Treatment and Triage Program</title>
+      <link>https://www.tenders.gov.au/Atm/Show/2b05f737-b4c8-487a-8d4a-19527a25b471</link>
+      <description>&lt;p&gt;The Department of Industry, Science and Resources is seeking a suitably qualified supplier to provide an integrated, nationally accessible early intervention triage and short-term treatment service for eligible employees experiencing new or emerging physical or psychological injury, illness or symptoms that are affecting, or may affect, their ability to work.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/2b05f737-b4c8-487a-8d4a-19527a25b471</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>PROCUR-125428212-447: Implementation of NOPSEMA's Regulatory Competency Framework</title>
@@ -210,6 +189,13 @@
       <description>&lt;p&gt;The Department is seeking an experienced contractor to provide planning, engineering, offshore recovery and transport services for the removal of subsea infrastructure from the Laminaria and Corallina fields to a nominated Australian port.&amp;nbsp;&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/270a195c-a914-4160-aaf8-f825fe0d7052</guid>
       <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PROC-17649: External Collection Agency (ECA) Mercantile Debt Management Services</title>
+      <link>https://www.tenders.gov.au/Atm/Show/a94e7587-7471-40f8-9351-1a37c93a64d1</link>
+      <description>&lt;p&gt;The Australian Taxation Office (ATO) is seeking to supplement its existing in-house debt management activities through engaging one or more External Collection Agencies (ECAs) to deliver Mercantile Debt Management Services.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/a94e7587-7471-40f8-9351-1a37c93a64d1</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>103942: Electronic Australian Standards</title>
@@ -356,6 +342,13 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>LSD/RFQ/113513/1: Samples of Hearing Protection System for Carl Gustav Recoilless Rifle Training Use for Evaluation</title>
+      <link>https://www.tenders.gov.au/Atm/Show/6d8a1c64-165e-4fca-a5b3-24f9b515e7ea</link>
+      <description>&lt;p&gt;Quotation for a solution comprising a single COTS/MOTS item or combination of COTS/MOTS items of wearable hearing protection to reduce risk of hearing damage when firing Carl Gustav Recoilless Rifle.&amp;nbsp;&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/6d8a1c64-165e-4fca-a5b3-24f9b515e7ea</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>PSC002888-03: Campus Utilities Building (CUB)</title>
       <link>https://www.tenders.gov.au/Atm/Show/11422ffa-f8db-4084-bf15-422a8a9aa8dc</link>
       <description>&lt;p&gt;&lt;span&gt;&lt;span&gt;The Australian Nuclear Science and Technology (ANSTO) Lucas Heights Campus was established in the 1950s, with many of its current buildings and much of its site infrastructure dating back to that era. There is a need to renew large areas of the Campus that include buildings that are well beyond their useful life, expensive to maintain, impractical to refurbish, and no longer meets the needs of the organisation.&lt;/span&gt;&lt;/span&gt;&lt;span&gt;&lt;span&gt;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;/p&gt;
@@ -385,13 +378,6 @@
       <description>&lt;p&gt;The Australian Electoral Commission (AEC)&amp;nbsp;is seeking to establish arrangements with multiple suppliers for the secure printing and packaging of election materials required to support Electoral Events. Services must be delivered to strict quality, security and legislative requirements, often within time-critical production schedules. Suppliers may tender for one, multiple or all categories of election material, with arrangements intended to provide national coverage and operational resilience across Australia.&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/4b15f585-995d-4084-9b63-c4b2e9b43c7f</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ATM_2026_7576: Australian Guidelines for Water Recycling - Update</title>
-      <link>https://www.tenders.gov.au/Atm/Show/a2b7e874-6515-4c9f-94a9-329ff4f85c33</link>
-      <description>&lt;p&gt;DCCEEW is seeking a service provider to develop a roadmap outlining a staged approach for updating the suite of AGWR guidance documents and deliver priority work within available funding.&lt;/p&gt;</description>
-      <guid>https://www.tenders.gov.au/Atm/Show/a2b7e874-6515-4c9f-94a9-329ff4f85c33</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>DHAPROC26_863: Civil and Landscape Works – Muirhead North Stages 1B, 1C and 2, Lee Point, NT</title>
@@ -527,6 +513,13 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>ATM_2026_7576: Australian Guidelines for Water Recycling - Update</title>
+      <link>https://www.tenders.gov.au/Atm/Show/a2b7e874-6515-4c9f-94a9-329ff4f85c33</link>
+      <description>&lt;p&gt;DCCEEW is seeking a service provider to develop a roadmap outlining a staged approach for updating the suite of AGWR guidance documents and deliver priority work within available funding.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/a2b7e874-6515-4c9f-94a9-329ff4f85c33</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>GA2025/2457: Laser ablation ICP-MS for geochemical and isotopic analysis</title>
       <link>https://www.tenders.gov.au/Atm/Show/7416cdb3-0bf8-4e5b-888c-765c282f83ac</link>
       <description>&lt;p&gt;Geoscience Australia is seeking to procure a Laser Ablation Inductively Coupled Plasma Mass Spectrometry (LA-ICP-MS) system as part of the Resourcing Australia’s Prosperity initiative (RAPi). The system will support geochemical and isotopic analysis and expand the analytical capabilities of the Geoscience Australia Laboratory.&lt;/p&gt;</description>
@@ -583,6 +576,13 @@
       <description>&lt;p&gt;Building refurbishment works at HMAS Stirling and Henderson&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/7e228fdd-bfe6-4e43-a957-9afc4d1dc44b</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A26/26: Asphalt Roads, Carparks &amp; Path Upgrades 26/27</title>
+      <link>https://www.tenders.gov.au/Atm/Show/1772b3d2-39d5-4596-b14f-fa4f72fe36c6</link>
+      <description>&lt;p&gt;The National Capital Authority (NCA) is seeking to engage a suitably experienced &amp;amp; reputable Contractor to undertake Minor Works in relation to Asphalt Concrete upgrades across the NCA estate.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/1772b3d2-39d5-4596-b14f-fa4f72fe36c6</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>DFAT-1105: Philippines - Harnessing Agricultural Resilience, Value Chains, and Enterprise for Sustainable Transformation (HARVEST)</title>
@@ -671,6 +671,13 @@
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;</description>
       <guid>https://www.tenders.gov.au/Atm/Show/5fc1443c-769d-4cff-a4fd-a0bd1871cc99</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>10033830: ECI Partners for Area Package 2 - Ourimbah to Cardiff including HSR Lake Macquarie Station</title>
+      <link>https://www.tenders.gov.au/Atm/Show/8b9ff753-412f-4210-b1c5-e509ec28cbf6</link>
+      <description>&lt;p&gt;High Speed Rail Authority: ECI Partners for Area Package 2 - Ourimbah to Cardiff including HSR Lake Macquarie Station.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/8b9ff753-412f-4210-b1c5-e509ec28cbf6</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>PROC-9177510: ACRCP6-Integrated Rust Initiative : National Coordinator</title>
